@@ -1,4 +1,4 @@
-NERD-1 CLARK - CONFIGURAZIONE RELAY BOARD RS485
+NERD-1 HP - CONFIGURAZIONE RELAY BOARD RS485
 ========================================
 
 Configurazione standard:

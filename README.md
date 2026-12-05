@@ -1,4 +1,4 @@
-# N.E.R.D. 1 – Clark Watermakers Controller
+# N.E.R.D. 1 – HP Watermakers Controller
 
 ESP32-S3 WROOM Sensor Node Edition
 
@@ -6,8 +6,8 @@ Developed by CobrAm GmbH – Blue Gold Watermakers.
 
 ## Overview
 
-Remote sensor acquisition node for N.E.R.D. 1 Clark
-energy recovery watermaker controllers.
+Remote sensor acquisition node for N.E.R.D. 1 HP
+conventional high-pressure watermaker controllers.
 
 ## Hardware interfaces
 
@@ -63,11 +63,11 @@ are included in this repository.
 
 ## Companion project
 
-NERD_1_CLARK_Watermakers_Controller_ESP32_S3_Touch
+NERD_1_HP_Watermakers_Controller_ESP32_S3_Touch
 
 ## Version
 
-1.0.0 – Clark Standard Sensor Node baseline
+1.0.0 – HP Standard Sensor Node baseline
 
 ## Copyright
 

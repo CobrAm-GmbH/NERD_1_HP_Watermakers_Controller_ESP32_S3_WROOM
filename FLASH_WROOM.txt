@@ -1,4 +1,4 @@
-NERD-1 CLARK - ESP32-S3 WROOM SENSOR NODE
+NERD-1 HP - ESP32-S3 WROOM SENSOR NODE
 ==================================
 
 Per mettere l'ESP32-S3 WROOM in modalità flash (download mode):
@@ -19,7 +19,7 @@ source ~/esp/v5.5.4/esp-idf/export.sh
 
 2. Apertura progetto
 
-cd ~/esp_projects/NERD_1_CLARK_Watermakers_Controller_ESP32_S3_WROOM
+cd ~/esp_projects/NERD_1_HP_Watermakers_Controller_ESP32_S3_WROOM
 
 3. Verifica porta USB
 

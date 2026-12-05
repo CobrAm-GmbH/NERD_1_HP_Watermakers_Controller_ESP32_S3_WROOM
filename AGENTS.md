@@ -1,4 +1,4 @@
-# N.E.R.D. 1 Clark WROOM – Development Rules
+# N.E.R.D. 1 HP WROOM – Development Rules
 
 ## General rules
 

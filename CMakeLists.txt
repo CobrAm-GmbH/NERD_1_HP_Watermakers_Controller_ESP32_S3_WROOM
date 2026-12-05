@@ -3,4 +3,4 @@
 cmake_minimum_required(VERSION 3.16)
 
 include($ENV{IDF_PATH}/tools/cmake/project.cmake)
-project(NERD_1_CLARK_Watermakers_Controller_ESP32_S3_WROOM)
+project(NERD_1_HP_Watermakers_Controller_ESP32_S3_WROOM)
